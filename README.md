@@ -13,6 +13,14 @@ Proyecto de ejemplo en Laravel 12 que importa el catálogo de una tienda WooComm
 - Panel con listado, buscador por nombre o SKU y botones de importación.
 - 11 pruebas automáticas.
 
+## Capturas
+
+![Panel de Laravel con el listado de productos importados de WooCommerce](docs/panel-productos-importados-woocommerce.png)
+
+![Búsqueda de un producto por SKU y historial de importaciones](docs/buscar-producto-sku-importado.png)
+
+![Importación fallida registrada con su mensaje de error en el historial](docs/importacion-fallida-historial.png)
+
 ## Requisitos
 
 - PHP 8.3 o superior con `pdo_sqlite`

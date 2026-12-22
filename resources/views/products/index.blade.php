@@ -66,7 +66,7 @@
             <thead><tr><th>Inicio</th><th>Modo</th><th>Estado</th><th>Nuevos</th><th>Actualizados</th><th>Errores</th></tr></thead>
             <tbody>
             @forelse($runs as $r)
-                <tr><td>{{ $r->started_at->format('d/m/Y H:i') }}</td><td>{{ $r->mode }}</td><td>{{ $r->status }}</td><td>{{ $r->created }}</td><td>{{ $r->updated }}</td><td>{{ $r->failed }}</td></tr>
+                <tr><td>{{ $r->started_at->format('d/m/Y H:i') }}</td><td>{{ $r->mode }}</td><td>{{ $r->status }}@if($r->error)<br><span class="muted">{{ \Illuminate\Support\Str::limit($r->error, 70) }}</span>@endif</td><td>{{ $r->created }}</td><td>{{ $r->updated }}</td><td>{{ $r->failed }}</td></tr>
             @empty
                 <tr><td colspan="6" class="muted">Sin importaciones todavía.</td></tr>
             @endforelse
